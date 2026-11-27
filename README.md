@@ -43,6 +43,7 @@ $lon-kicadflow 从当前保存PCB导出Gerber和钻孔，打包制造ZIP，不�
 ## 内容
 
 - [技能入口与任务路由](lon-kicadflow/SKILL.md)
+- [学习型原理图风格：页面结构、阅读顺序与注释栏](lon-kicadflow/references/schematic-style.md)
 - [环境探测、CLI、Python与IPC](lon-kicadflow/references/environment-and-ipc.md)
 - [创建工程与原理图](lon-kicadflow/references/projects-and-schematics.md)
 - [分层模块化原理图：页划分、接口与验证](lon-kicadflow/references/hierarchical-schematics.md)
